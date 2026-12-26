@@ -1,0 +1,757 @@
+{
+  "suite": "Official NeurIPS TabZilla Hard & OpenML-CC18 30-Dataset Benchmark",
+  "source": "OpenML (https://www.openml.org) via sklearn.datasets.fetch_openml",
+  "n_datasets": 30,
+  "datasets": [
+    {
+      "openml_id": 3,
+      "slug": "kr-vs-kp",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 3196,
+      "n_features": 36,
+      "n_num": 0,
+      "n_cat": 36,
+      "n_classes": 2,
+      "class_names": [
+        "nowin",
+        "won"
+      ],
+      "class_counts": [
+        1527,
+        1669
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_3_kr-vs-kp.parquet",
+      "bytes": 26554,
+      "sha256": "5b736fbb824458ff352aede674d3f0b59cca73a524f164a598617142bc61f7d0"
+    },
+    {
+      "openml_id": 11,
+      "slug": "balance-scale",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 625,
+      "n_features": 4,
+      "n_num": 4,
+      "n_cat": 0,
+      "n_classes": 3,
+      "class_names": [
+        "B",
+        "L",
+        "R"
+      ],
+      "class_counts": [
+        49,
+        288,
+        288
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_11_balance-scale.parquet",
+      "bytes": 4077,
+      "sha256": "cde583dd221433166ddebbe3775cddce83f0ea91ade9dd14e32b1f8a63114f31"
+    },
+    {
+      "openml_id": 14,
+      "slug": "mfeat-fourier",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 2000,
+      "n_features": 76,
+      "n_num": 76,
+      "n_cat": 0,
+      "n_classes": 10,
+      "class_names": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_14_mfeat-fourier.parquet",
+      "bytes": 1464749,
+      "sha256": "98452fa9923310f34bc9344f52a6fcf73cf34a11af9a908b7a2362affa07a7c3"
+    },
+    {
+      "openml_id": 22,
+      "slug": "mfeat-zernike",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 2000,
+      "n_features": 47,
+      "n_num": 47,
+      "n_cat": 0,
+      "n_classes": 10,
+      "class_names": [
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_22_mfeat-zernike.parquet",
+      "bytes": 906316,
+      "sha256": "4741f9ece527de51a36f3ab94d35a0bb9e9a0461cac3690542d7250db4500c3f"
+    },
+    {
+      "openml_id": 23,
+      "slug": "cmc",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 1473,
+      "n_features": 9,
+      "n_num": 2,
+      "n_cat": 7,
+      "n_classes": 3,
+      "class_names": [
+        "1",
+        "2",
+        "3"
+      ],
+      "class_counts": [
+        629,
+        333,
+        511
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_23_cmc.parquet",
+      "bytes": 10889,
+      "sha256": "9eb33285ef8c2ee7eb906ffdbf8c6b2f65f6556c4467c9fe15956f4342e61901"
+    },
+    {
+      "openml_id": 29,
+      "slug": "credit-approval",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 690,
+      "n_features": 15,
+      "n_num": 6,
+      "n_cat": 9,
+      "n_classes": 2,
+      "class_names": [
+        "+",
+        "-"
+      ],
+      "class_counts": [
+        307,
+        383
+      ],
+      "missing_cells": 67,
+      "parquet_file": "openml_29_credit-approval.parquet",
+      "bytes": 19340,
+      "sha256": "943e3969647f58ace3c01fe14677ed0aefebb09a670689d7947d8603f51b86c8"
+    },
+    {
+      "openml_id": 31,
+      "slug": "credit-g",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 1000,
+      "n_features": 20,
+      "n_num": 7,
+      "n_cat": 13,
+      "n_classes": 2,
+      "class_names": [
+        "bad",
+        "good"
+      ],
+      "class_counts": [
+        300,
+        700
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_31_credit-g.parquet",
+      "bytes": 25339,
+      "sha256": "56c830fa963c71c3fcf1d18f47b0f367ee4c5c89fde47ac4286729711b9c55f9"
+    },
+    {
+      "openml_id": 37,
+      "slug": "diabetes",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 768,
+      "n_features": 8,
+      "n_num": 8,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "tested_negative",
+        "tested_positive"
+      ],
+      "class_counts": [
+        500,
+        268
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_37_diabetes.parquet",
+      "bytes": 16649,
+      "sha256": "c52f9bc0db980623779c4c8ddffe5dca9f1e47deb56490bad665f9428fe53b36"
+    },
+    {
+      "openml_id": 44,
+      "slug": "spambase",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 4601,
+      "n_features": 57,
+      "n_num": 57,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "0",
+        "1"
+      ],
+      "class_counts": [
+        2788,
+        1813
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_44_spambase.parquet",
+      "bytes": 238191,
+      "sha256": "7160fe2cd5ec6b13c4b82e4accf667c3d17a9f3bf421d0ea4311029f7e1d54f4"
+    },
+    {
+      "openml_id": 50,
+      "slug": "tic-tac-toe",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 958,
+      "n_features": 9,
+      "n_num": 0,
+      "n_cat": 9,
+      "n_classes": 2,
+      "class_names": [
+        "negative",
+        "positive"
+      ],
+      "class_counts": [
+        332,
+        626
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_50_tic-tac-toe.parquet",
+      "bytes": 8172,
+      "sha256": "a56200568091c9a24987b3ca08df81b707341baa6ec0a8c531bb0cc55a1a5245"
+    },
+    {
+      "openml_id": 54,
+      "slug": "vehicle",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 846,
+      "n_features": 18,
+      "n_num": 18,
+      "n_cat": 0,
+      "n_classes": 4,
+      "class_names": [
+        "bus",
+        "opel",
+        "saab",
+        "van"
+      ],
+      "class_counts": [
+        218,
+        212,
+        217,
+        199
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_54_vehicle.parquet",
+      "bytes": 31003,
+      "sha256": "e258ae69c1e37ba265d330e7a0c4b5e00220bf578299fb08ca35824be6d2cb4e"
+    },
+    {
+      "openml_id": 182,
+      "slug": "satimage",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 6430,
+      "n_features": 36,
+      "n_num": 36,
+      "n_cat": 0,
+      "n_classes": 6,
+      "class_names": [
+        "1.",
+        "2.",
+        "3.",
+        "4.",
+        "5.",
+        "7."
+      ],
+      "class_counts": [
+        1531,
+        703,
+        1356,
+        625,
+        707,
+        1508
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_182_satimage.parquet",
+      "bytes": 242086,
+      "sha256": "fef4e5f47c749dd39cec05bb572a585f3abe4d64fe8baafec2643546eb7f4d2e"
+    },
+    {
+      "openml_id": 188,
+      "slug": "eucalyptus",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 736,
+      "n_features": 19,
+      "n_num": 14,
+      "n_cat": 5,
+      "n_classes": 5,
+      "class_names": [
+        "average",
+        "best",
+        "good",
+        "low",
+        "none"
+      ],
+      "class_counts": [
+        130,
+        105,
+        214,
+        107,
+        180
+      ],
+      "missing_cells": 448,
+      "parquet_file": "openml_188_eucalyptus.parquet",
+      "bytes": 24739,
+      "sha256": "e94cfa1f75f6bdafa2dc38069ca3ca015fc1654dcedcc6f59be4e4bb2af6d95b"
+    },
+    {
+      "openml_id": 469,
+      "slug": "analcatdata_dmft",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 797,
+      "n_features": 4,
+      "n_num": 0,
+      "n_cat": 4,
+      "n_classes": 6,
+      "class_names": [
+        "All_methods",
+        "Diet_enrichment",
+        "Health_education",
+        "Mouthwash",
+        "None",
+        "Oral_hygiene"
+      ],
+      "class_counts": [
+        127,
+        132,
+        124,
+        155,
+        136,
+        123
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_469_analcatdata_dmft.parquet",
+      "bytes": 4415,
+      "sha256": "1f92a78ab9e75b191467fec5d13127adbce8bd781e7df6f565e082f2821abb00"
+    },
+    {
+      "openml_id": 1063,
+      "slug": "kc2",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 522,
+      "n_features": 21,
+      "n_num": 21,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "no",
+        "yes"
+      ],
+      "class_counts": [
+        415,
+        107
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1063_kc2.parquet",
+      "bytes": 34822,
+      "sha256": "92e4288d9a05498357f7d1ca75d891bcdd97a9cdaff4123cc7da28058b14073b"
+    },
+    {
+      "openml_id": 1067,
+      "slug": "kc1",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 2109,
+      "n_features": 21,
+      "n_num": 21,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "false",
+        "true"
+      ],
+      "class_counts": [
+        1783,
+        326
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1067_kc1.parquet",
+      "bytes": 75334,
+      "sha256": "24ee3bb4ec00ed7ccba5ee8ec2651ae79cb5ce2ec57e43b890c4e9e1eb9e574e"
+    },
+    {
+      "openml_id": 1068,
+      "slug": "pc1",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 1109,
+      "n_features": 21,
+      "n_num": 21,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "false",
+        "true"
+      ],
+      "class_counts": [
+        1032,
+        77
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1068_pc1.parquet",
+      "bytes": 61241,
+      "sha256": "c865b6064e1a3a42236c4a95c1e2c26f529d57c55f1491c4d02a697a02d93ed1"
+    },
+    {
+      "openml_id": 1464,
+      "slug": "blood-transfusion",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 748,
+      "n_features": 4,
+      "n_num": 4,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "1",
+        "2"
+      ],
+      "class_counts": [
+        570,
+        178
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1464_blood-transfusion.parquet",
+      "bytes": 6404,
+      "sha256": "71c3a8005fee972b8e7ca847fd6e03b3bb443e4ae95876c4f66ada387b44f5e0"
+    },
+    {
+      "openml_id": 1479,
+      "slug": "hill-valley",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 1212,
+      "n_features": 100,
+      "n_num": 100,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "0",
+        "1"
+      ],
+      "class_counts": [
+        606,
+        606
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1479_hill-valley.parquet",
+      "bytes": 863064,
+      "sha256": "e731fe82ce692547afa6f5a1fadd7b689717e6185471c91bbc14b4dcd7952919"
+    },
+    {
+      "openml_id": 1480,
+      "slug": "ilpd",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 583,
+      "n_features": 10,
+      "n_num": 9,
+      "n_cat": 1,
+      "n_classes": 2,
+      "class_names": [
+        "1",
+        "2"
+      ],
+      "class_counts": [
+        416,
+        167
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1480_ilpd.parquet",
+      "bytes": 15790,
+      "sha256": "8db033d5e046b1e2bb09721c313820edc2c44dbbc9a8f4a85e3426637cae0d96"
+    },
+    {
+      "openml_id": 1485,
+      "slug": "madelon",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 2600,
+      "n_features": 500,
+      "n_num": 500,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "1",
+        "2"
+      ],
+      "class_counts": [
+        1300,
+        1300
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1485_madelon.parquet",
+      "bytes": 1734818,
+      "sha256": "53d7e126569ce1ffbe35493312d1bf1cd98121edeb63a80e6f988f4b995b9bec"
+    },
+    {
+      "openml_id": 1487,
+      "slug": "ozone-level-8hr",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 2534,
+      "n_features": 72,
+      "n_num": 72,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "1",
+        "2"
+      ],
+      "class_counts": [
+        2374,
+        160
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1487_ozone-level-8hr.parquet",
+      "bytes": 310550,
+      "sha256": "11195bf899d69e7f3a5973ce9d4ac82dd01334c8971e8a0a68f6ae9fc56174fb"
+    },
+    {
+      "openml_id": 1489,
+      "slug": "phoneme",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 5404,
+      "n_features": 5,
+      "n_num": 5,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "1",
+        "2"
+      ],
+      "class_counts": [
+        3818,
+        1586
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1489_phoneme.parquet",
+      "bytes": 255000,
+      "sha256": "4cce61c4adb04e00d17e4b11aad757ee542c3001820c1350bdbadae21e56a282"
+    },
+    {
+      "openml_id": 1494,
+      "slug": "qsar-biodeg",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 1055,
+      "n_features": 41,
+      "n_num": 41,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "1",
+        "2"
+      ],
+      "class_counts": [
+        699,
+        356
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1494_qsar-biodeg.parquet",
+      "bytes": 93730,
+      "sha256": "2c56a95885968a88d1db7b7f04863b2359aac532ad6fe6991d04f4fb3559734b"
+    },
+    {
+      "openml_id": 1497,
+      "slug": "wall-robot-navigation",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 5456,
+      "n_features": 24,
+      "n_num": 24,
+      "n_cat": 0,
+      "n_classes": 4,
+      "class_names": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "class_counts": [
+        2205,
+        2097,
+        328,
+        826
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_1497_wall-robot-navigation.parquet",
+      "bytes": 362440,
+      "sha256": "11084fd019fc249e24ff31eaa3ffa0aaf8e5a9e2efd37ef3df8148fd4b48839d"
+    },
+    {
+      "openml_id": 40701,
+      "slug": "churn",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 5000,
+      "n_features": 20,
+      "n_num": 16,
+      "n_cat": 4,
+      "n_classes": 2,
+      "class_names": [
+        "0",
+        "1"
+      ],
+      "class_counts": [
+        4293,
+        707
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_40701_churn.parquet",
+      "bytes": 176721,
+      "sha256": "d1882da1d04d1992ad53143eaaf2902297d0491db396f952a088363e81615f43"
+    },
+    {
+      "openml_id": 40975,
+      "slug": "car",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 1728,
+      "n_features": 6,
+      "n_num": 0,
+      "n_cat": 6,
+      "n_classes": 4,
+      "class_names": [
+        "acc",
+        "good",
+        "unacc",
+        "vgood"
+      ],
+      "class_counts": [
+        384,
+        69,
+        1210,
+        65
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_40975_car.parquet",
+      "bytes": 4611,
+      "sha256": "532f719654d6364b189e5ef89739ec9c8e5160bce54d8e5c0d0e4e7374fdc06e"
+    },
+    {
+      "openml_id": 40982,
+      "slug": "steel-plates-fault",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 1941,
+      "n_features": 27,
+      "n_num": 27,
+      "n_cat": 0,
+      "n_classes": 7,
+      "class_names": [
+        "Bumps",
+        "Dirtiness",
+        "K_Scratch",
+        "Other_Faults",
+        "Pastry",
+        "Stains",
+        "Z_Scratch"
+      ],
+      "class_counts": [
+        402,
+        55,
+        391,
+        673,
+        158,
+        72,
+        190
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_40982_steel-plates-fault.parquet",
+      "bytes": 174920,
+      "sha256": "4fdde9f9b2130294d928a2d664416b0b34763bece70d8b15eff052c4da39d36a"
+    },
+    {
+      "openml_id": 40983,
+      "slug": "wilt",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 4839,
+      "n_features": 5,
+      "n_num": 5,
+      "n_cat": 0,
+      "n_classes": 2,
+      "class_names": [
+        "1",
+        "2"
+      ],
+      "class_counts": [
+        4578,
+        261
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_40983_wilt.parquet",
+      "bytes": 194555,
+      "sha256": "c7338c2e297e2630fa1dcfa63d3975cb0e2f6d2caf9e3dd630893e244d9ce6af"
+    },
+    {
+      "openml_id": 40984,
+      "slug": "segment",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 2310,
+      "n_features": 18,
+      "n_num": 18,
+      "n_cat": 0,
+      "n_classes": 7,
+      "class_names": [
+        "brickface",
+        "cement",
+        "foliage",
+        "grass",
+        "path",
+        "sky",
+        "window"
+      ],
+      "class_counts": [
+        330,
+        330,
+        330,
+        330,
+        330,
+        330,
+        330
+      ],
+      "missing_cells": 0,
+      "parquet_file": "openml_40984_segment.parquet",
+      "bytes": 135540,
+      "sha256": "9ca6b2b18c52e92d3d39a5bdfe6ebe9c95147cb74aadce5a3712e62694c7d524"
+    }
+  ]
+}

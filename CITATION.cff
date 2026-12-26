@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BW-TABZILLA-PRISM in your research or commercial systems, please cite this work."
+title: "BW-TABZILLA-PRISM: Commercial-Safe Multi-Family Nested Stacking and Spectral Kernel Fusion on the Official 30-Dataset NeurIPS TabZilla / OpenML-CC18 Benchmark"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-26"
+url: "https://github.com/c1theo/BW-TABZILLA-PRISM"
+license: "MIT"

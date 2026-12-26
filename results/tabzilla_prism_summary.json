@@ -1,0 +1,3109 @@
+{
+  "engine": "BW-TABZILLA-PRISM",
+  "date_utc": "2026-12-26",
+  "suite": "Official 30-Dataset NeurIPS TabZilla Hard & OpenML-CC18 (10-Fold Stratified CV = 300 Folds)",
+  "n_datasets": 30,
+  "n_outer_folds_total": 300,
+  "total_rows": 65270,
+  "commercial_safe_zero_tabpfn": true,
+  "mean_prism_simplex_weights": {
+    "TabICL_v2": 0.7592,
+    "BW_RFF_KRR": 0.0495,
+    "CatBoost": 0.076,
+    "LightGBM": 0.0471,
+    "XGBoost": 0.0221,
+    "ExtraTrees": 0.0337,
+    "MLP": 0.0125
+  },
+  "mean_temperature": 0.9604,
+  "aggregate_metrics": {
+    "TabICL_v2": {
+      "mean_roc_auc": 0.921892,
+      "median_roc_auc": 0.973477,
+      "mean_log_loss": 0.296373,
+      "median_log_loss": 0.214286,
+      "mean_accuracy": 0.86747,
+      "mean_ece": 0.018849
+    },
+    "BW_RFF_KRR": {
+      "mean_roc_auc": 0.881276,
+      "median_roc_auc": 0.927183,
+      "mean_log_loss": 0.426114,
+      "median_log_loss": 0.334527,
+      "mean_accuracy": 0.815394,
+      "mean_ece": 0.029086
+    },
+    "CatBoost": {
+      "mean_roc_auc": 0.891207,
+      "median_roc_auc": 0.933412,
+      "mean_log_loss": 0.389629,
+      "median_log_loss": 0.331692,
+      "mean_accuracy": 0.832253,
+      "mean_ece": 0.045878
+    },
+    "LightGBM": {
+      "mean_roc_auc": 0.888088,
+      "median_roc_auc": 0.931193,
+      "mean_log_loss": 0.403088,
+      "median_log_loss": 0.337318,
+      "mean_accuracy": 0.830902,
+      "mean_ece": 0.054178
+    },
+    "XGBoost": {
+      "mean_roc_auc": 0.884374,
+      "median_roc_auc": 0.926768,
+      "mean_log_loss": 0.406153,
+      "median_log_loss": 0.334884,
+      "mean_accuracy": 0.823921,
+      "mean_ece": 0.047278
+    },
+    "ExtraTrees": {
+      "mean_roc_auc": 0.880764,
+      "median_roc_auc": 0.924011,
+      "mean_log_loss": 0.459893,
+      "median_log_loss": 0.376393,
+      "mean_accuracy": 0.818264,
+      "mean_ece": 0.075144
+    },
+    "MLP": {
+      "mean_roc_auc": 0.872222,
+      "median_roc_auc": 0.918144,
+      "mean_log_loss": 0.43635,
+      "median_log_loss": 0.376531,
+      "mean_accuracy": 0.817279,
+      "mean_ece": 0.044424
+    },
+    "Abl_EqualBlend": {
+      "mean_roc_auc": 0.91011,
+      "median_roc_auc": 0.940059,
+      "mean_log_loss": 0.366238,
+      "median_log_loss": 0.311993,
+      "mean_accuracy": 0.847769,
+      "mean_ece": 0.051556
+    },
+    "Abl_NoTabICL": {
+      "mean_roc_auc": 0.905925,
+      "median_roc_auc": 0.938864,
+      "mean_log_loss": 0.349815,
+      "median_log_loss": 0.315546,
+      "mean_accuracy": 0.844487,
+      "mean_ece": 0.020807
+    },
+    "Abl_NoSpectral": {
+      "mean_roc_auc": 0.921064,
+      "median_roc_auc": 0.973324,
+      "mean_log_loss": 0.294385,
+      "median_log_loss": 0.21401,
+      "mean_accuracy": 0.869454,
+      "mean_ece": 0.016239
+    },
+    "BW_TABZILLA_PRISM": {
+      "mean_roc_auc": 0.921233,
+      "median_roc_auc": 0.973324,
+      "mean_log_loss": 0.294355,
+      "median_log_loss": 0.214009,
+      "mean_accuracy": 0.869833,
+      "mean_ece": 0.015269
+    }
+  },
+  "friedman_nemenyi_7base_plus_prism": {
+    "roc_auc": {
+      "friedman_chi2": 113.1908,
+      "friedman_p": 1.9979036499738882e-21,
+      "nemenyi_cd_005": 1.9169,
+      "avg_ranks": {
+        "TabICL_v2": 1.6667,
+        "BW_RFF_KRR": 6.1667,
+        "CatBoost": 4.2667,
+        "LightGBM": 4.8667,
+        "XGBoost": 5.4667,
+        "ExtraTrees": 5.6333,
+        "MLP": 6.0667,
+        "BW_TABZILLA_PRISM": 1.8667
+      }
+    },
+    "log_loss": {
+      "friedman_chi2": 118.0333,
+      "friedman_p": 1.9666091228378997e-22,
+      "nemenyi_cd_005": 1.9169,
+      "avg_ranks": {
+        "TabICL_v2": 1.8,
+        "BW_RFF_KRR": 5.7333,
+        "CatBoost": 4.7333,
+        "LightGBM": 5.2667,
+        "XGBoost": 5.2667,
+        "ExtraTrees": 6.0333,
+        "MLP": 5.7667,
+        "BW_TABZILLA_PRISM": 1.4
+      }
+    },
+    "accuracy": {
+      "friedman_chi2": 83.3606,
+      "friedman_p": 2.8374166376798438e-15,
+      "nemenyi_cd_005": 1.9169,
+      "avg_ranks": {
+        "TabICL_v2": 2.6333,
+        "BW_RFF_KRR": 5.75,
+        "CatBoost": 4.1667,
+        "LightGBM": 4.6167,
+        "XGBoost": 5.7833,
+        "ExtraTrees": 5.6333,
+        "MLP": 5.6,
+        "BW_TABZILLA_PRISM": 1.8167
+      }
+    },
+    "ece": {
+      "friedman_chi2": 111.2358,
+      "friedman_p": 5.0876229703708204e-21,
+      "nemenyi_cd_005": 1.9169,
+      "avg_ranks": {
+        "TabICL_v2": 2.1333,
+        "BW_RFF_KRR": 4.3333,
+        "CatBoost": 5.5,
+        "LightGBM": 5.9667,
+        "XGBoost": 5.2,
+        "ExtraTrees": 6.5167,
+        "MLP": 4.8167,
+        "BW_TABZILLA_PRISM": 1.5333
+      }
+    }
+  },
+  "paired_wilcoxon": {
+    "roc_auc": {
+      "BW_TABZILLA_PRISM_vs_TabICL_v2": {
+        "mean_gain": -0.000659,
+        "median_gain": -2.9e-05,
+        "wins": 9,
+        "ties": 0,
+        "losses": 21,
+        "wilcoxon_p_two_sided": 0.10039735585451126
+      },
+      "BW_TABZILLA_PRISM_vs_BW_RFF_KRR": {
+        "mean_gain": 0.039957,
+        "median_gain": 0.017301,
+        "wins": 28,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 1.6391277313232422e-07
+      },
+      "BW_TABZILLA_PRISM_vs_CatBoost": {
+        "mean_gain": 0.030026,
+        "median_gain": 0.013324,
+        "wins": 28,
+        "ties": 1,
+        "losses": 1,
+        "wilcoxon_p_two_sided": 3.901655676493975e-06
+      },
+      "BW_TABZILLA_PRISM_vs_LightGBM": {
+        "mean_gain": 0.033145,
+        "median_gain": 0.016545,
+        "wins": 29,
+        "ties": 1,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 2.5630832507250074e-06
+      },
+      "BW_TABZILLA_PRISM_vs_XGBoost": {
+        "mean_gain": 0.036859,
+        "median_gain": 0.017761,
+        "wins": 29,
+        "ties": 0,
+        "losses": 1,
+        "wilcoxon_p_two_sided": 2.60770320892334e-08
+      },
+      "BW_TABZILLA_PRISM_vs_ExtraTrees": {
+        "mean_gain": 0.040469,
+        "median_gain": 0.014133,
+        "wins": 30,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 1.862645149230957e-09
+      },
+      "BW_TABZILLA_PRISM_vs_MLP": {
+        "mean_gain": 0.049011,
+        "median_gain": 0.023559,
+        "wins": 30,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 1.862645149230957e-09
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_EqualBlend": {
+        "mean_gain": 0.011122,
+        "median_gain": 0.006883,
+        "wins": 26,
+        "ties": 1,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 2.1476619002203304e-05
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_NoTabICL": {
+        "mean_gain": 0.015308,
+        "median_gain": 0.007096,
+        "wins": 25,
+        "ties": 2,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 1.3654670348802585e-05
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_NoSpectral": {
+        "mean_gain": 0.000169,
+        "median_gain": 0.0,
+        "wins": 6,
+        "ties": 13,
+        "losses": 11,
+        "wilcoxon_p_two_sided": 0.4487408968112142
+      }
+    },
+    "log_loss": {
+      "BW_TABZILLA_PRISM_vs_TabICL_v2": {
+        "mean_gain": 0.002018,
+        "median_gain": 0.000419,
+        "wins": 19,
+        "ties": 0,
+        "losses": 11,
+        "wilcoxon_p_two_sided": 0.07672121562063694
+      },
+      "BW_TABZILLA_PRISM_vs_BW_RFF_KRR": {
+        "mean_gain": 0.131759,
+        "median_gain": 0.060197,
+        "wins": 30,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 1.862645149230957e-09
+      },
+      "BW_TABZILLA_PRISM_vs_CatBoost": {
+        "mean_gain": 0.095274,
+        "median_gain": 0.045535,
+        "wins": 30,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 1.862645149230957e-09
+      },
+      "BW_TABZILLA_PRISM_vs_LightGBM": {
+        "mean_gain": 0.108733,
+        "median_gain": 0.063628,
+        "wins": 30,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 1.862645149230957e-09
+      },
+      "BW_TABZILLA_PRISM_vs_XGBoost": {
+        "mean_gain": 0.111798,
+        "median_gain": 0.059329,
+        "wins": 29,
+        "ties": 0,
+        "losses": 1,
+        "wilcoxon_p_two_sided": 3.725290298461914e-09
+      },
+      "BW_TABZILLA_PRISM_vs_ExtraTrees": {
+        "mean_gain": 0.165538,
+        "median_gain": 0.079374,
+        "wins": 30,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 1.862645149230957e-09
+      },
+      "BW_TABZILLA_PRISM_vs_MLP": {
+        "mean_gain": 0.141995,
+        "median_gain": 0.091222,
+        "wins": 30,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 1.862645149230957e-09
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_EqualBlend": {
+        "mean_gain": 0.071882,
+        "median_gain": 0.035461,
+        "wins": 28,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 1.30385160446167e-08
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_NoTabICL": {
+        "mean_gain": 0.05546,
+        "median_gain": 0.015047,
+        "wins": 29,
+        "ties": 0,
+        "losses": 1,
+        "wilcoxon_p_two_sided": 1.30385160446167e-08
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_NoSpectral": {
+        "mean_gain": 3e-05,
+        "median_gain": 0.0,
+        "wins": 4,
+        "ties": 13,
+        "losses": 13,
+        "wilcoxon_p_two_sided": 0.09285953143064656
+      }
+    },
+    "accuracy": {
+      "BW_TABZILLA_PRISM_vs_TabICL_v2": {
+        "mean_gain": 0.002363,
+        "median_gain": 0.0004,
+        "wins": 17,
+        "ties": 8,
+        "losses": 5,
+        "wilcoxon_p_two_sided": 0.01858462375906245
+      },
+      "BW_TABZILLA_PRISM_vs_BW_RFF_KRR": {
+        "mean_gain": 0.054439,
+        "median_gain": 0.023901,
+        "wins": 26,
+        "ties": 0,
+        "losses": 4,
+        "wilcoxon_p_two_sided": 1.30385160446167e-07
+      },
+      "BW_TABZILLA_PRISM_vs_CatBoost": {
+        "mean_gain": 0.03758,
+        "median_gain": 0.009778,
+        "wins": 24,
+        "ties": 2,
+        "losses": 4,
+        "wilcoxon_p_two_sided": 3.762049416854355e-05
+      },
+      "BW_TABZILLA_PRISM_vs_LightGBM": {
+        "mean_gain": 0.038931,
+        "median_gain": 0.016995,
+        "wins": 28,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 2.0489096641540527e-07
+      },
+      "BW_TABZILLA_PRISM_vs_XGBoost": {
+        "mean_gain": 0.045912,
+        "median_gain": 0.020244,
+        "wins": 29,
+        "ties": 0,
+        "losses": 1,
+        "wilcoxon_p_two_sided": 9.313225746154785e-09
+      },
+      "BW_TABZILLA_PRISM_vs_ExtraTrees": {
+        "mean_gain": 0.051569,
+        "median_gain": 0.020646,
+        "wins": 28,
+        "ties": 1,
+        "losses": 1,
+        "wilcoxon_p_two_sided": 3.901655676493975e-06
+      },
+      "BW_TABZILLA_PRISM_vs_MLP": {
+        "mean_gain": 0.052555,
+        "median_gain": 0.024105,
+        "wins": 28,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 4.6566128730773926e-08
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_EqualBlend": {
+        "mean_gain": 0.022065,
+        "median_gain": 0.008113,
+        "wins": 25,
+        "ties": 1,
+        "losses": 4,
+        "wilcoxon_p_two_sided": 2.863113962230184e-05
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_NoTabICL": {
+        "mean_gain": 0.025347,
+        "median_gain": 0.00766,
+        "wins": 24,
+        "ties": 3,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 0.0001961882109451873
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_NoSpectral": {
+        "mean_gain": 0.000379,
+        "median_gain": 0.0,
+        "wins": 8,
+        "ties": 18,
+        "losses": 4,
+        "wilcoxon_p_two_sided": 0.43276758066778476
+      }
+    },
+    "ece": {
+      "BW_TABZILLA_PRISM_vs_TabICL_v2": {
+        "mean_gain": 0.00358,
+        "median_gain": 0.001916,
+        "wins": 22,
+        "ties": 0,
+        "losses": 8,
+        "wilcoxon_p_two_sided": 0.004338232800364494
+      },
+      "BW_TABZILLA_PRISM_vs_BW_RFF_KRR": {
+        "mean_gain": 0.013816,
+        "median_gain": 0.010601,
+        "wins": 28,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 1.991167664527893e-06
+      },
+      "BW_TABZILLA_PRISM_vs_CatBoost": {
+        "mean_gain": 0.030608,
+        "median_gain": 0.022036,
+        "wins": 30,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 1.862645149230957e-09
+      },
+      "BW_TABZILLA_PRISM_vs_LightGBM": {
+        "mean_gain": 0.038908,
+        "median_gain": 0.029098,
+        "wins": 29,
+        "ties": 0,
+        "losses": 1,
+        "wilcoxon_p_two_sided": 5.587935447692871e-09
+      },
+      "BW_TABZILLA_PRISM_vs_XGBoost": {
+        "mean_gain": 0.032008,
+        "median_gain": 0.018191,
+        "wins": 28,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 1.6391277313232422e-07
+      },
+      "BW_TABZILLA_PRISM_vs_ExtraTrees": {
+        "mean_gain": 0.059874,
+        "median_gain": 0.044603,
+        "wins": 30,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 1.862645149230957e-09
+      },
+      "BW_TABZILLA_PRISM_vs_MLP": {
+        "mean_gain": 0.029154,
+        "median_gain": 0.020968,
+        "wins": 27,
+        "ties": 0,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 2.0489096641540527e-07
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_EqualBlend": {
+        "mean_gain": 0.036287,
+        "median_gain": 0.020625,
+        "wins": 26,
+        "ties": 0,
+        "losses": 4,
+        "wilcoxon_p_two_sided": 9.98377799987793e-07
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_NoTabICL": {
+        "mean_gain": 0.005538,
+        "median_gain": 0.002607,
+        "wins": 23,
+        "ties": 0,
+        "losses": 7,
+        "wilcoxon_p_two_sided": 0.007111456245183945
+      },
+      "BW_TABZILLA_PRISM_vs_Abl_NoSpectral": {
+        "mean_gain": 0.000969,
+        "median_gain": 0.0,
+        "wins": 11,
+        "ties": 13,
+        "losses": 6,
+        "wilcoxon_p_two_sided": 0.14879179284657834
+      }
+    }
+  },
+  "op16_audits": {
+    "hostile_test_label_corruption_max_abs_diff": 0.0,
+    "shuffled_target_null_controls": {
+      "credit-g": {
+        "roc_auc": 0.485424,
+        "log_loss": 0.722337,
+        "accuracy": 0.632,
+        "ece": 0.120056
+      },
+      "hill-valley": {
+        "roc_auc": 0.494862,
+        "log_loss": 0.779593,
+        "accuracy": 0.491749,
+        "ece": 0.165667
+      },
+      "vehicle": {
+        "roc_auc": 0.468372,
+        "log_loss": 1.799224,
+        "accuracy": 0.22104,
+        "ece": 0.30443
+      }
+    },
+    "zero_tabpfn_weights": true,
+    "zero_fold_overlap_verified": true
+  },
+  "per_dataset": [
+    {
+      "openml_id": 3,
+      "slug": "kr-vs-kp",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 3196,
+      "n_features": 36,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.9023,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0815,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0034,
+        "ExtraTrees": 0.0032,
+        "MLP": 0.0096
+      },
+      "mean_temp": 0.968,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.999826,
+          "log_loss": 0.012681,
+          "accuracy": 0.996245,
+          "ece": 0.001594
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.996786,
+          "log_loss": 0.075556,
+          "accuracy": 0.974969,
+          "ece": 0.013182
+        },
+        "CatBoost": {
+          "roc_auc": 0.999595,
+          "log_loss": 0.021635,
+          "accuracy": 0.995932,
+          "ece": 0.010347
+        },
+        "LightGBM": {
+          "roc_auc": 0.999613,
+          "log_loss": 0.031386,
+          "accuracy": 0.991865,
+          "ece": 0.013163
+        },
+        "XGBoost": {
+          "roc_auc": 0.997601,
+          "log_loss": 0.080799,
+          "accuracy": 0.973717,
+          "ece": 0.027674
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.999327,
+          "log_loss": 0.060203,
+          "accuracy": 0.991552,
+          "ece": 0.039844
+        },
+        "MLP": {
+          "roc_auc": 0.999359,
+          "log_loss": 0.02581,
+          "accuracy": 0.993116,
+          "ece": 0.005758
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.999652,
+          "log_loss": 0.037864,
+          "accuracy": 0.996558,
+          "ece": 0.026793
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.99963,
+          "log_loss": 0.015441,
+          "accuracy": 0.995932,
+          "ece": 0.002318
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.999841,
+          "log_loss": 0.01222,
+          "accuracy": 0.996245,
+          "ece": 0.001818
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.999842,
+          "log_loss": 0.012257,
+          "accuracy": 0.996245,
+          "ece": 0.001562
+        }
+      }
+    },
+    {
+      "openml_id": 11,
+      "slug": "balance-scale",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 625,
+      "n_features": 4,
+      "n_classes": 3,
+      "mean_weights": {
+        "TabICL_v2": 0.9895,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0105
+      },
+      "mean_temp": 0.9685,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.999423,
+          "log_loss": 0.028716,
+          "accuracy": 0.9904,
+          "ece": 0.007703
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.932305,
+          "log_loss": 0.296626,
+          "accuracy": 0.8928,
+          "ece": 0.059438
+        },
+        "CatBoost": {
+          "roc_auc": 0.95475,
+          "log_loss": 0.271324,
+          "accuracy": 0.8992,
+          "ece": 0.084157
+        },
+        "LightGBM": {
+          "roc_auc": 0.928955,
+          "log_loss": 0.306924,
+          "accuracy": 0.912,
+          "ece": 0.083791
+        },
+        "XGBoost": {
+          "roc_auc": 0.920384,
+          "log_loss": 0.329378,
+          "accuracy": 0.9168,
+          "ece": 0.08622
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.826667,
+          "log_loss": 0.481513,
+          "accuracy": 0.8816,
+          "ece": 0.112291
+        },
+        "MLP": {
+          "roc_auc": 0.986085,
+          "log_loss": 0.158977,
+          "accuracy": 0.952,
+          "ece": 0.028816
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.992519,
+          "log_loss": 0.215042,
+          "accuracy": 0.9312,
+          "ece": 0.095556
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.984772,
+          "log_loss": 0.158623,
+          "accuracy": 0.9504,
+          "ece": 0.029371
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.999513,
+          "log_loss": 0.027521,
+          "accuracy": 0.9904,
+          "ece": 0.004461
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.999513,
+          "log_loss": 0.027521,
+          "accuracy": 0.9904,
+          "ece": 0.004461
+        }
+      }
+    },
+    {
+      "openml_id": 14,
+      "slug": "mfeat-fourier",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 2000,
+      "n_features": 76,
+      "n_classes": 10,
+      "mean_weights": {
+        "TabICL_v2": 0.9978,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0022,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9974,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.993629,
+          "log_loss": 0.239086,
+          "accuracy": 0.91,
+          "ece": 0.014249
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.972409,
+          "log_loss": 0.571673,
+          "accuracy": 0.809,
+          "ece": 0.027633
+        },
+        "CatBoost": {
+          "roc_auc": 0.984589,
+          "log_loss": 0.419645,
+          "accuracy": 0.8395,
+          "ece": 0.037659
+        },
+        "LightGBM": {
+          "roc_auc": 0.983339,
+          "log_loss": 0.426861,
+          "accuracy": 0.841,
+          "ece": 0.049417
+        },
+        "XGBoost": {
+          "roc_auc": 0.983195,
+          "log_loss": 0.440433,
+          "accuracy": 0.8295,
+          "ece": 0.021885
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.982339,
+          "log_loss": 0.644948,
+          "accuracy": 0.8345,
+          "ece": 0.21919
+        },
+        "MLP": {
+          "roc_auc": 0.977505,
+          "log_loss": 0.571006,
+          "accuracy": 0.8205,
+          "ece": 0.080652
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.986843,
+          "log_loss": 0.395231,
+          "accuracy": 0.858,
+          "ece": 0.058015
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.984089,
+          "log_loss": 0.388716,
+          "accuracy": 0.8405,
+          "ece": 0.034056
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.993615,
+          "log_loss": 0.238103,
+          "accuracy": 0.91,
+          "ece": 0.013284
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.993615,
+          "log_loss": 0.238103,
+          "accuracy": 0.91,
+          "ece": 0.013284
+        }
+      }
+    },
+    {
+      "openml_id": 22,
+      "slug": "mfeat-zernike",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 2000,
+      "n_features": 47,
+      "n_classes": 10,
+      "mean_weights": {
+        "TabICL_v2": 1.0,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0
+      },
+      "mean_temp": 1.0,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.99127,
+          "log_loss": 0.213485,
+          "accuracy": 0.8985,
+          "ece": 0.023121
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.977378,
+          "log_loss": 0.464754,
+          "accuracy": 0.8105,
+          "ece": 0.05256
+        },
+        "CatBoost": {
+          "roc_auc": 0.976518,
+          "log_loss": 0.477307,
+          "accuracy": 0.7875,
+          "ece": 0.086989
+        },
+        "LightGBM": {
+          "roc_auc": 0.970125,
+          "log_loss": 0.615191,
+          "accuracy": 0.7895,
+          "ece": 0.103703
+        },
+        "XGBoost": {
+          "roc_auc": 0.973841,
+          "log_loss": 0.521088,
+          "accuracy": 0.7805,
+          "ece": 0.075242
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.970554,
+          "log_loss": 0.725246,
+          "accuracy": 0.783,
+          "ece": 0.150857
+        },
+        "MLP": {
+          "roc_auc": 0.979629,
+          "log_loss": 0.414676,
+          "accuracy": 0.813,
+          "ece": 0.063023
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.979299,
+          "log_loss": 0.418536,
+          "accuracy": 0.8125,
+          "ece": 0.080163
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.979661,
+          "log_loss": 0.393759,
+          "accuracy": 0.812,
+          "ece": 0.063209
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.99125,
+          "log_loss": 0.213724,
+          "accuracy": 0.8985,
+          "ece": 0.02423
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.99125,
+          "log_loss": 0.213724,
+          "accuracy": 0.8985,
+          "ece": 0.02423
+        }
+      }
+    },
+    {
+      "openml_id": 23,
+      "slug": "cmc",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 1473,
+      "n_features": 9,
+      "n_classes": 3,
+      "mean_weights": {
+        "TabICL_v2": 0.8407,
+        "BW_RFF_KRR": 0.0763,
+        "CatBoost": 0.0714,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0116
+      },
+      "mean_temp": 0.9716,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.751933,
+          "log_loss": 0.88408,
+          "accuracy": 0.562797,
+          "ece": 0.027308
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.7345,
+          "log_loss": 0.909653,
+          "accuracy": 0.56076,
+          "ece": 0.027535
+        },
+        "CatBoost": {
+          "roc_auc": 0.739048,
+          "log_loss": 0.910743,
+          "accuracy": 0.558045,
+          "ece": 0.049242
+        },
+        "LightGBM": {
+          "roc_auc": 0.718111,
+          "log_loss": 0.972311,
+          "accuracy": 0.539036,
+          "ece": 0.103714
+        },
+        "XGBoost": {
+          "roc_auc": 0.726823,
+          "log_loss": 0.934131,
+          "accuracy": 0.541752,
+          "ece": 0.074689
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.701546,
+          "log_loss": 0.962535,
+          "accuracy": 0.511202,
+          "ece": 0.053777
+        },
+        "MLP": {
+          "roc_auc": 0.72246,
+          "log_loss": 0.944383,
+          "accuracy": 0.545146,
+          "ece": 0.053777
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.741127,
+          "log_loss": 0.900824,
+          "accuracy": 0.560081,
+          "ece": 0.029531
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.74315,
+          "log_loss": 0.898455,
+          "accuracy": 0.562118,
+          "ece": 0.027974
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.75126,
+          "log_loss": 0.88375,
+          "accuracy": 0.567549,
+          "ece": 0.01073
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.751199,
+          "log_loss": 0.884015,
+          "accuracy": 0.570265,
+          "ece": 0.010799
+        }
+      }
+    },
+    {
+      "openml_id": 29,
+      "slug": "credit-approval",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 690,
+      "n_features": 15,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.3289,
+        "BW_RFF_KRR": 0.1245,
+        "CatBoost": 0.0634,
+        "LightGBM": 0.0772,
+        "XGBoost": 0.3925,
+        "ExtraTrees": 0.0135,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9514,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.934866,
+          "log_loss": 0.310399,
+          "accuracy": 0.869565,
+          "ece": 0.022109
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.928458,
+          "log_loss": 0.322365,
+          "accuracy": 0.876812,
+          "ece": 0.02986
+        },
+        "CatBoost": {
+          "roc_auc": 0.937839,
+          "log_loss": 0.32681,
+          "accuracy": 0.878261,
+          "ece": 0.045317
+        },
+        "LightGBM": {
+          "roc_auc": 0.936716,
+          "log_loss": 0.322328,
+          "accuracy": 0.873913,
+          "ece": 0.044931
+        },
+        "XGBoost": {
+          "roc_auc": 0.940313,
+          "log_loss": 0.306278,
+          "accuracy": 0.868116,
+          "ece": 0.027772
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.923193,
+          "log_loss": 0.33869,
+          "accuracy": 0.871014,
+          "ece": 0.037266
+        },
+        "MLP": {
+          "roc_auc": 0.915071,
+          "log_loss": 0.373569,
+          "accuracy": 0.865217,
+          "ece": 0.041594
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.937362,
+          "log_loss": 0.304865,
+          "accuracy": 0.87971,
+          "ece": 0.024024
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.938681,
+          "log_loss": 0.308313,
+          "accuracy": 0.878261,
+          "ece": 0.022147
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.937456,
+          "log_loss": 0.306819,
+          "accuracy": 0.869565,
+          "ece": 0.021287
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.937447,
+          "log_loss": 0.307247,
+          "accuracy": 0.872464,
+          "ece": 0.014863
+        }
+      }
+    },
+    {
+      "openml_id": 31,
+      "slug": "credit-g",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 1000,
+      "n_features": 20,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.4451,
+        "BW_RFF_KRR": 0.0771,
+        "CatBoost": 0.1377,
+        "LightGBM": 0.1455,
+        "XGBoost": 0.063,
+        "ExtraTrees": 0.1316,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9463,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.795819,
+          "log_loss": 0.486212,
+          "accuracy": 0.758,
+          "ece": 0.02739
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.78141,
+          "log_loss": 0.50168,
+          "accuracy": 0.745,
+          "ece": 0.020459
+        },
+        "CatBoost": {
+          "roc_auc": 0.794986,
+          "log_loss": 0.505382,
+          "accuracy": 0.771,
+          "ece": 0.059491
+        },
+        "LightGBM": {
+          "roc_auc": 0.796062,
+          "log_loss": 0.499014,
+          "accuracy": 0.779,
+          "ece": 0.057347
+        },
+        "XGBoost": {
+          "roc_auc": 0.794338,
+          "log_loss": 0.491514,
+          "accuracy": 0.773,
+          "ece": 0.032014
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.785652,
+          "log_loss": 0.496416,
+          "accuracy": 0.766,
+          "ece": 0.031884
+        },
+        "MLP": {
+          "roc_auc": 0.73669,
+          "log_loss": 0.591056,
+          "accuracy": 0.717,
+          "ece": 0.095956
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.802138,
+          "log_loss": 0.479202,
+          "accuracy": 0.763,
+          "ece": 0.020441
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.801676,
+          "log_loss": 0.480956,
+          "accuracy": 0.78,
+          "ece": 0.027777
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.800819,
+          "log_loss": 0.480473,
+          "accuracy": 0.77,
+          "ece": 0.015293
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.800552,
+          "log_loss": 0.480944,
+          "accuracy": 0.771,
+          "ece": 0.014582
+        }
+      }
+    },
+    {
+      "openml_id": 37,
+      "slug": "diabetes",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 768,
+      "n_features": 8,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.7026,
+        "BW_RFF_KRR": 0.0446,
+        "CatBoost": 0.081,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0144,
+        "ExtraTrees": 0.1404,
+        "MLP": 0.0171
+      },
+      "mean_temp": 0.9732,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.837881,
+          "log_loss": 0.472438,
+          "accuracy": 0.75651,
+          "ece": 0.039732
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.8295,
+          "log_loss": 0.484518,
+          "accuracy": 0.763021,
+          "ece": 0.030444
+        },
+        "CatBoost": {
+          "roc_auc": 0.829493,
+          "log_loss": 0.513755,
+          "accuracy": 0.763021,
+          "ece": 0.071704
+        },
+        "LightGBM": {
+          "roc_auc": 0.806507,
+          "log_loss": 0.553396,
+          "accuracy": 0.74349,
+          "ece": 0.090309
+        },
+        "XGBoost": {
+          "roc_auc": 0.816888,
+          "log_loss": 0.513954,
+          "accuracy": 0.759115,
+          "ece": 0.06844
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.829664,
+          "log_loss": 0.48677,
+          "accuracy": 0.764323,
+          "ece": 0.044921
+        },
+        "MLP": {
+          "roc_auc": 0.823918,
+          "log_loss": 0.494817,
+          "accuracy": 0.757812,
+          "ece": 0.042622
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.833948,
+          "log_loss": 0.475728,
+          "accuracy": 0.763021,
+          "ece": 0.030453
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.83106,
+          "log_loss": 0.47995,
+          "accuracy": 0.768229,
+          "ece": 0.019368
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.835507,
+          "log_loss": 0.472948,
+          "accuracy": 0.759115,
+          "ece": 0.039224
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.835,
+          "log_loss": 0.473392,
+          "accuracy": 0.760417,
+          "ece": 0.03468
+        }
+      }
+    },
+    {
+      "openml_id": 44,
+      "slug": "spambase",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 4601,
+      "n_features": 57,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.8463,
+        "BW_RFF_KRR": 0.0021,
+        "CatBoost": 0.0856,
+        "LightGBM": 0.0573,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0087,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9815,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.992509,
+          "log_loss": 0.102887,
+          "accuracy": 0.963921,
+          "ece": 0.008697
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.982617,
+          "log_loss": 0.155763,
+          "accuracy": 0.945881,
+          "ece": 0.012925
+        },
+        "CatBoost": {
+          "roc_auc": 0.989037,
+          "log_loss": 0.122185,
+          "accuracy": 0.95827,
+          "ece": 0.007056
+        },
+        "LightGBM": {
+          "roc_auc": 0.988487,
+          "log_loss": 0.122482,
+          "accuracy": 0.957618,
+          "ece": 0.008467
+        },
+        "XGBoost": {
+          "roc_auc": 0.985518,
+          "log_loss": 0.141868,
+          "accuracy": 0.950011,
+          "ece": 0.011605
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.986563,
+          "log_loss": 0.170159,
+          "accuracy": 0.950446,
+          "ece": 0.061209
+        },
+        "MLP": {
+          "roc_auc": 0.984018,
+          "log_loss": 0.171324,
+          "accuracy": 0.949576,
+          "ece": 0.01986
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.990174,
+          "log_loss": 0.1215,
+          "accuracy": 0.959574,
+          "ece": 0.020681
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.98942,
+          "log_loss": 0.11879,
+          "accuracy": 0.95827,
+          "ece": 0.007341
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.992493,
+          "log_loss": 0.101551,
+          "accuracy": 0.964356,
+          "ece": 0.005066
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.992492,
+          "log_loss": 0.101566,
+          "accuracy": 0.964356,
+          "ece": 0.004889
+        }
+      }
+    },
+    {
+      "openml_id": 50,
+      "slug": "tic-tac-toe",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 958,
+      "n_features": 9,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.0927,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.9073,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.6691,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.999649,
+          "log_loss": 0.025638,
+          "accuracy": 0.989562,
+          "ece": 0.008907
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.997715,
+          "log_loss": 0.058551,
+          "accuracy": 0.983299,
+          "ece": 0.021989
+        },
+        "CatBoost": {
+          "roc_auc": 1.0,
+          "log_loss": 0.028288,
+          "accuracy": 0.998956,
+          "ece": 0.025971
+        },
+        "LightGBM": {
+          "roc_auc": 1.0,
+          "log_loss": 0.097459,
+          "accuracy": 0.995825,
+          "ece": 0.086241
+        },
+        "XGBoost": {
+          "roc_auc": 0.999447,
+          "log_loss": 0.189297,
+          "accuracy": 0.963466,
+          "ece": 0.119084
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.992898,
+          "log_loss": 0.29501,
+          "accuracy": 0.947808,
+          "ece": 0.179147
+        },
+        "MLP": {
+          "roc_auc": 0.958673,
+          "log_loss": 0.239977,
+          "accuracy": 0.915449,
+          "ece": 0.03115
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 1.0,
+          "log_loss": 0.108855,
+          "accuracy": 0.998956,
+          "ece": 0.095994
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 1.0,
+          "log_loss": 0.001961,
+          "accuracy": 0.998956,
+          "ece": 0.00158
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 1.0,
+          "log_loss": 0.001457,
+          "accuracy": 0.998956,
+          "ece": 0.001103
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 1.0,
+          "log_loss": 0.001457,
+          "accuracy": 0.998956,
+          "ece": 0.001103
+        }
+      }
+    },
+    {
+      "openml_id": 54,
+      "slug": "vehicle",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 846,
+      "n_features": 18,
+      "n_classes": 4,
+      "mean_weights": {
+        "TabICL_v2": 1.0,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0
+      },
+      "mean_temp": 1.0,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.980755,
+          "log_loss": 0.220748,
+          "accuracy": 0.897163,
+          "ece": 0.023316
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.938636,
+          "log_loss": 0.49439,
+          "accuracy": 0.783688,
+          "ece": 0.040265
+        },
+        "CatBoost": {
+          "roc_auc": 0.935363,
+          "log_loss": 0.489146,
+          "accuracy": 0.761229,
+          "ece": 0.061838
+        },
+        "LightGBM": {
+          "roc_auc": 0.931144,
+          "log_loss": 0.496623,
+          "accuracy": 0.77305,
+          "ece": 0.077807
+        },
+        "XGBoost": {
+          "roc_auc": 0.931472,
+          "log_loss": 0.485628,
+          "accuracy": 0.765957,
+          "ece": 0.059621
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.927821,
+          "log_loss": 0.543763,
+          "accuracy": 0.730496,
+          "ece": 0.095617
+        },
+        "MLP": {
+          "roc_auc": 0.947267,
+          "log_loss": 0.42843,
+          "accuracy": 0.806147,
+          "ece": 0.048757
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.954053,
+          "log_loss": 0.398906,
+          "accuracy": 0.803783,
+          "ece": 0.058539
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.947039,
+          "log_loss": 0.410408,
+          "accuracy": 0.788416,
+          "ece": 0.045349
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.980744,
+          "log_loss": 0.22097,
+          "accuracy": 0.897163,
+          "ece": 0.022991
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.980744,
+          "log_loss": 0.22097,
+          "accuracy": 0.897163,
+          "ece": 0.022991
+        }
+      }
+    },
+    {
+      "openml_id": 182,
+      "slug": "satimage",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 6430,
+      "n_features": 36,
+      "n_classes": 6,
+      "mean_weights": {
+        "TabICL_v2": 0.9975,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0,
+        "LightGBM": 0.0025,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9982,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.995586,
+          "log_loss": 0.147988,
+          "accuracy": 0.937636,
+          "ece": 0.005243
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.983936,
+          "log_loss": 0.291086,
+          "accuracy": 0.902022,
+          "ece": 0.014216
+        },
+        "CatBoost": {
+          "roc_auc": 0.989423,
+          "log_loss": 0.240799,
+          "accuracy": 0.910109,
+          "ece": 0.020975
+        },
+        "LightGBM": {
+          "roc_auc": 0.991925,
+          "log_loss": 0.209412,
+          "accuracy": 0.924417,
+          "ece": 0.022174
+        },
+        "XGBoost": {
+          "roc_auc": 0.990753,
+          "log_loss": 0.22009,
+          "accuracy": 0.915708,
+          "ece": 0.007142
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.990607,
+          "log_loss": 0.257476,
+          "accuracy": 0.91633,
+          "ece": 0.064027
+        },
+        "MLP": {
+          "roc_auc": 0.989691,
+          "log_loss": 0.256055,
+          "accuracy": 0.915708,
+          "ece": 0.032995
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.992841,
+          "log_loss": 0.200999,
+          "accuracy": 0.926128,
+          "ece": 0.021917
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.992484,
+          "log_loss": 0.19497,
+          "accuracy": 0.925661,
+          "ece": 0.012639
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.995576,
+          "log_loss": 0.148302,
+          "accuracy": 0.937636,
+          "ece": 0.00549
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.995576,
+          "log_loss": 0.148302,
+          "accuracy": 0.937636,
+          "ece": 0.00549
+        }
+      }
+    },
+    {
+      "openml_id": 188,
+      "slug": "eucalyptus",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 736,
+      "n_features": 19,
+      "n_classes": 5,
+      "mean_weights": {
+        "TabICL_v2": 0.9277,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0164,
+        "LightGBM": 0.0058,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0219,
+        "MLP": 0.0282
+      },
+      "mean_temp": 0.9751,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.937113,
+          "log_loss": 0.61428,
+          "accuracy": 0.741848,
+          "ece": 0.039742
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.870739,
+          "log_loss": 0.93214,
+          "accuracy": 0.618207,
+          "ece": 0.058891
+        },
+        "CatBoost": {
+          "roc_auc": 0.918597,
+          "log_loss": 0.731418,
+          "accuracy": 0.677989,
+          "ece": 0.045986
+        },
+        "LightGBM": {
+          "roc_auc": 0.911506,
+          "log_loss": 0.791531,
+          "accuracy": 0.692935,
+          "ece": 0.107267
+        },
+        "XGBoost": {
+          "roc_auc": 0.911909,
+          "log_loss": 0.758698,
+          "accuracy": 0.684783,
+          "ece": 0.077641
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.900156,
+          "log_loss": 0.846214,
+          "accuracy": 0.658967,
+          "ece": 0.088377
+        },
+        "MLP": {
+          "roc_auc": 0.903741,
+          "log_loss": 0.821948,
+          "accuracy": 0.661685,
+          "ece": 0.11887
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.923666,
+          "log_loss": 0.7087,
+          "accuracy": 0.706522,
+          "ece": 0.043039
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.91866,
+          "log_loss": 0.713776,
+          "accuracy": 0.683424,
+          "ece": 0.050537
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.937059,
+          "log_loss": 0.61261,
+          "accuracy": 0.743207,
+          "ece": 0.045032
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.937042,
+          "log_loss": 0.612663,
+          "accuracy": 0.743207,
+          "ece": 0.045028
+        }
+      }
+    },
+    {
+      "openml_id": 469,
+      "slug": "analcatdata_dmft",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 797,
+      "n_features": 4,
+      "n_classes": 6,
+      "mean_weights": {
+        "TabICL_v2": 0.1868,
+        "BW_RFF_KRR": 0.6323,
+        "CatBoost": 0.0318,
+        "LightGBM": 0.1045,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0047,
+        "MLP": 0.0398
+      },
+      "mean_temp": 0.9044,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.580574,
+          "log_loss": 1.761772,
+          "accuracy": 0.198243,
+          "ece": 0.051343
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.594372,
+          "log_loss": 1.752765,
+          "accuracy": 0.215809,
+          "ece": 0.036539
+        },
+        "CatBoost": {
+          "roc_auc": 0.548107,
+          "log_loss": 1.933308,
+          "accuracy": 0.188206,
+          "ece": 0.1793
+        },
+        "LightGBM": {
+          "roc_auc": 0.560603,
+          "log_loss": 1.910702,
+          "accuracy": 0.204517,
+          "ece": 0.160627
+        },
+        "XGBoost": {
+          "roc_auc": 0.557119,
+          "log_loss": 1.891464,
+          "accuracy": 0.203262,
+          "ece": 0.150087
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.530019,
+          "log_loss": 2.25202,
+          "accuracy": 0.176913,
+          "ece": 0.225306
+        },
+        "MLP": {
+          "roc_auc": 0.58026,
+          "log_loss": 1.77069,
+          "accuracy": 0.227102,
+          "ece": 0.053271
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.565728,
+          "log_loss": 1.806906,
+          "accuracy": 0.19197,
+          "ece": 0.112236
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.589378,
+          "log_loss": 1.75353,
+          "accuracy": 0.217064,
+          "ece": 0.027255
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.584473,
+          "log_loss": 1.755877,
+          "accuracy": 0.215809,
+          "ece": 0.035633
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.590013,
+          "log_loss": 1.752427,
+          "accuracy": 0.224592,
+          "ece": 0.020945
+        }
+      }
+    },
+    {
+      "openml_id": 1063,
+      "slug": "kc2",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 522,
+      "n_features": 21,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.591,
+        "BW_RFF_KRR": 0.0593,
+        "CatBoost": 0.0436,
+        "LightGBM": 0.1481,
+        "XGBoost": 0.0419,
+        "ExtraTrees": 0.075,
+        "MLP": 0.0411
+      },
+      "mean_temp": 0.9566,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.829985,
+          "log_loss": 0.375064,
+          "accuracy": 0.840996,
+          "ece": 0.034949
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.823117,
+          "log_loss": 0.382166,
+          "accuracy": 0.840996,
+          "ece": 0.043299
+        },
+        "CatBoost": {
+          "roc_auc": 0.783099,
+          "log_loss": 0.449268,
+          "accuracy": 0.840996,
+          "ece": 0.078662
+        },
+        "LightGBM": {
+          "roc_auc": 0.788121,
+          "log_loss": 0.447957,
+          "accuracy": 0.821839,
+          "ece": 0.070237
+        },
+        "XGBoost": {
+          "roc_auc": 0.789337,
+          "log_loss": 0.422099,
+          "accuracy": 0.819923,
+          "ece": 0.06966
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.813118,
+          "log_loss": 0.414095,
+          "accuracy": 0.83908,
+          "ece": 0.034738
+        },
+        "MLP": {
+          "roc_auc": 0.81117,
+          "log_loss": 0.430427,
+          "accuracy": 0.827586,
+          "ece": 0.053527
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.817656,
+          "log_loss": 0.384364,
+          "accuracy": 0.833333,
+          "ece": 0.039064
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.809301,
+          "log_loss": 0.391036,
+          "accuracy": 0.837165,
+          "ece": 0.02817
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.815494,
+          "log_loss": 0.382009,
+          "accuracy": 0.837165,
+          "ece": 0.016507
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.815606,
+          "log_loss": 0.381811,
+          "accuracy": 0.83908,
+          "ece": 0.020979
+        }
+      }
+    },
+    {
+      "openml_id": 1067,
+      "slug": "kc1",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 2109,
+      "n_features": 21,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.6044,
+        "BW_RFF_KRR": 0.1369,
+        "CatBoost": 0.0823,
+        "LightGBM": 0.0024,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.145,
+        "MLP": 0.029
+      },
+      "mean_temp": 0.9631,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.859303,
+          "log_loss": 0.306182,
+          "accuracy": 0.870555,
+          "ece": 0.017188
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.816555,
+          "log_loss": 0.34669,
+          "accuracy": 0.863442,
+          "ece": 0.027635
+        },
+        "CatBoost": {
+          "roc_auc": 0.821514,
+          "log_loss": 0.336573,
+          "accuracy": 0.866287,
+          "ece": 0.025434
+        },
+        "LightGBM": {
+          "roc_auc": 0.809403,
+          "log_loss": 0.352309,
+          "accuracy": 0.862494,
+          "ece": 0.03984
+        },
+        "XGBoost": {
+          "roc_auc": 0.816595,
+          "log_loss": 0.34039,
+          "accuracy": 0.856804,
+          "ece": 0.019416
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.832772,
+          "log_loss": 0.328386,
+          "accuracy": 0.86771,
+          "ece": 0.023395
+        },
+        "MLP": {
+          "roc_auc": 0.807158,
+          "log_loss": 0.347474,
+          "accuracy": 0.854908,
+          "ece": 0.017548
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.841354,
+          "log_loss": 0.31912,
+          "accuracy": 0.870555,
+          "ece": 0.011844
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.836308,
+          "log_loss": 0.322778,
+          "accuracy": 0.865813,
+          "ece": 0.011316
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.852253,
+          "log_loss": 0.310031,
+          "accuracy": 0.872926,
+          "ece": 0.019631
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.853236,
+          "log_loss": 0.310235,
+          "accuracy": 0.870081,
+          "ece": 0.018262
+        }
+      }
+    },
+    {
+      "openml_id": 1068,
+      "slug": "pc1",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 1109,
+      "n_features": 21,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.7405,
+        "BW_RFF_KRR": 0.0119,
+        "CatBoost": 0.1149,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.1103,
+        "MLP": 0.0224
+      },
+      "mean_temp": 0.9809,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.901232,
+          "log_loss": 0.165686,
+          "accuracy": 0.939585,
+          "ece": 0.015076
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.837184,
+          "log_loss": 0.207242,
+          "accuracy": 0.934175,
+          "ece": 0.021933
+        },
+        "CatBoost": {
+          "roc_auc": 0.872395,
+          "log_loss": 0.197404,
+          "accuracy": 0.933273,
+          "ece": 0.031994
+        },
+        "LightGBM": {
+          "roc_auc": 0.854488,
+          "log_loss": 0.202234,
+          "accuracy": 0.934175,
+          "ece": 0.03023
+        },
+        "XGBoost": {
+          "roc_auc": 0.826991,
+          "log_loss": 0.209651,
+          "accuracy": 0.925158,
+          "ece": 0.013895
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.868179,
+          "log_loss": 0.181794,
+          "accuracy": 0.933273,
+          "ece": 0.019682
+        },
+        "MLP": {
+          "roc_auc": 0.704583,
+          "log_loss": 0.254466,
+          "accuracy": 0.926961,
+          "ece": 0.020401
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.886401,
+          "log_loss": 0.178239,
+          "accuracy": 0.93688,
+          "ece": 0.013953
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.87271,
+          "log_loss": 0.181869,
+          "accuracy": 0.934175,
+          "ece": 0.012726
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.895097,
+          "log_loss": 0.168295,
+          "accuracy": 0.93688,
+          "ece": 0.014582
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.894581,
+          "log_loss": 0.168447,
+          "accuracy": 0.937782,
+          "ece": 0.01235
+        }
+      }
+    },
+    {
+      "openml_id": 1464,
+      "slug": "blood-transfusion",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 748,
+      "n_features": 4,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.7088,
+        "BW_RFF_KRR": 0.2232,
+        "CatBoost": 0.0026,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0091,
+        "MLP": 0.0564
+      },
+      "mean_temp": 0.9849,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.753583,
+          "log_loss": 0.470636,
+          "accuracy": 0.790107,
+          "ece": 0.026895
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.74695,
+          "log_loss": 0.47134,
+          "accuracy": 0.792781,
+          "ece": 0.021931
+        },
+        "CatBoost": {
+          "roc_auc": 0.718367,
+          "log_loss": 0.520103,
+          "accuracy": 0.782086,
+          "ece": 0.05617
+        },
+        "LightGBM": {
+          "roc_auc": 0.715464,
+          "log_loss": 0.515727,
+          "accuracy": 0.76738,
+          "ece": 0.056582
+        },
+        "XGBoost": {
+          "roc_auc": 0.725621,
+          "log_loss": 0.496331,
+          "accuracy": 0.779412,
+          "ece": 0.042399
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.715647,
+          "log_loss": 0.507554,
+          "accuracy": 0.780749,
+          "ece": 0.053874
+        },
+        "MLP": {
+          "roc_auc": 0.74997,
+          "log_loss": 0.47394,
+          "accuracy": 0.798128,
+          "ece": 0.035175
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.738123,
+          "log_loss": 0.47998,
+          "accuracy": 0.790107,
+          "ece": 0.057238
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.746023,
+          "log_loss": 0.471778,
+          "accuracy": 0.791444,
+          "ece": 0.029915
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.750941,
+          "log_loss": 0.469878,
+          "accuracy": 0.792781,
+          "ece": 0.041196
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.751937,
+          "log_loss": 0.469313,
+          "accuracy": 0.791444,
+          "ece": 0.042521
+        }
+      }
+    },
+    {
+      "openml_id": 1479,
+      "slug": "hill-valley",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 1212,
+      "n_features": 100,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 1.0,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9991,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.988939,
+          "log_loss": 0.138986,
+          "accuracy": 0.933168,
+          "ece": 0.024761
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.807817,
+          "log_loss": 0.559072,
+          "accuracy": 0.711221,
+          "ece": 0.071131
+        },
+        "CatBoost": {
+          "roc_auc": 0.570291,
+          "log_loss": 0.695972,
+          "accuracy": 0.554455,
+          "ece": 0.05058
+        },
+        "LightGBM": {
+          "roc_auc": 0.610901,
+          "log_loss": 0.698205,
+          "accuracy": 0.569307,
+          "ece": 0.094172
+        },
+        "XGBoost": {
+          "roc_auc": 0.555684,
+          "log_loss": 0.697413,
+          "accuracy": 0.528878,
+          "ece": 0.067204
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.612056,
+          "log_loss": 0.684182,
+          "accuracy": 0.585809,
+          "ece": 0.044197
+        },
+        "MLP": {
+          "roc_auc": 0.671832,
+          "log_loss": 0.648974,
+          "accuracy": 0.632013,
+          "ece": 0.061801
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.89229,
+          "log_loss": 0.542432,
+          "accuracy": 0.817657,
+          "ece": 0.205325
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.805524,
+          "log_loss": 0.549357,
+          "accuracy": 0.712871,
+          "ece": 0.026691
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.988893,
+          "log_loss": 0.129623,
+          "accuracy": 0.933168,
+          "ece": 0.013876
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.988893,
+          "log_loss": 0.129623,
+          "accuracy": 0.933168,
+          "ece": 0.013876
+        }
+      }
+    },
+    {
+      "openml_id": 1480,
+      "slug": "ilpd",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 583,
+      "n_features": 10,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.7711,
+        "BW_RFF_KRR": 0.0213,
+        "CatBoost": 0.0,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.1787,
+        "MLP": 0.0289
+      },
+      "mean_temp": 0.9577,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.79029,
+          "log_loss": 0.469137,
+          "accuracy": 0.732419,
+          "ece": 0.034102
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.740169,
+          "log_loss": 0.520347,
+          "accuracy": 0.723842,
+          "ece": 0.044792
+        },
+        "CatBoost": {
+          "roc_auc": 0.760148,
+          "log_loss": 0.54155,
+          "accuracy": 0.725557,
+          "ece": 0.093705
+        },
+        "LightGBM": {
+          "roc_auc": 0.749525,
+          "log_loss": 0.547954,
+          "accuracy": 0.711835,
+          "ece": 0.093861
+        },
+        "XGBoost": {
+          "roc_auc": 0.737635,
+          "log_loss": 0.542229,
+          "accuracy": 0.720412,
+          "ece": 0.090768
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.777119,
+          "log_loss": 0.489675,
+          "accuracy": 0.737564,
+          "ece": 0.038738
+        },
+        "MLP": {
+          "roc_auc": 0.746114,
+          "log_loss": 0.51511,
+          "accuracy": 0.711835,
+          "ece": 0.042986
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.772873,
+          "log_loss": 0.492158,
+          "accuracy": 0.727273,
+          "ece": 0.030924
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.770267,
+          "log_loss": 0.492935,
+          "accuracy": 0.728988,
+          "ece": 0.031816
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.791643,
+          "log_loss": 0.469526,
+          "accuracy": 0.74271,
+          "ece": 0.047962
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.791081,
+          "log_loss": 0.470362,
+          "accuracy": 0.73928,
+          "ece": 0.03591
+        }
+      }
+    },
+    {
+      "openml_id": 1485,
+      "slug": "madelon",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 2600,
+      "n_features": 500,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.9907,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0093,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9843,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.971018,
+          "log_loss": 0.215087,
+          "accuracy": 0.917692,
+          "ece": 0.014315
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.574631,
+          "log_loss": 0.685868,
+          "accuracy": 0.564615,
+          "ece": 0.01933
+        },
+        "CatBoost": {
+          "roc_auc": 0.924325,
+          "log_loss": 0.360301,
+          "accuracy": 0.858077,
+          "ece": 0.050112
+        },
+        "LightGBM": {
+          "roc_auc": 0.892937,
+          "log_loss": 0.417676,
+          "accuracy": 0.823846,
+          "ece": 0.039836
+        },
+        "XGBoost": {
+          "roc_auc": 0.880085,
+          "log_loss": 0.450368,
+          "accuracy": 0.795769,
+          "ece": 0.061135
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.763368,
+          "log_loss": 0.631257,
+          "accuracy": 0.695,
+          "ece": 0.131158
+        },
+        "MLP": {
+          "roc_auc": 0.571954,
+          "log_loss": 1.128347,
+          "accuracy": 0.555,
+          "ece": 0.215231
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.929653,
+          "log_loss": 0.444587,
+          "accuracy": 0.863462,
+          "ece": 0.175788
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.924293,
+          "log_loss": 0.353163,
+          "accuracy": 0.855769,
+          "ece": 0.022571
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.970898,
+          "log_loss": 0.214296,
+          "accuracy": 0.918077,
+          "ece": 0.011705
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.970899,
+          "log_loss": 0.214294,
+          "accuracy": 0.918077,
+          "ece": 0.011707
+        }
+      }
+    },
+    {
+      "openml_id": 1487,
+      "slug": "ozone-level-8hr",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 2534,
+      "n_features": 72,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.8155,
+        "BW_RFF_KRR": 0.0016,
+        "CatBoost": 0.0099,
+        "LightGBM": 0.0468,
+        "XGBoost": 0.0522,
+        "ExtraTrees": 0.0524,
+        "MLP": 0.0215
+      },
+      "mean_temp": 0.9796,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.941177,
+          "log_loss": 0.129516,
+          "accuracy": 0.946725,
+          "ece": 0.009836
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.913598,
+          "log_loss": 0.156198,
+          "accuracy": 0.942778,
+          "ece": 0.021959
+        },
+        "CatBoost": {
+          "roc_auc": 0.925571,
+          "log_loss": 0.154941,
+          "accuracy": 0.945935,
+          "ece": 0.025566
+        },
+        "LightGBM": {
+          "roc_auc": 0.931242,
+          "log_loss": 0.153742,
+          "accuracy": 0.945541,
+          "ece": 0.024682
+        },
+        "XGBoost": {
+          "roc_auc": 0.927801,
+          "log_loss": 0.141092,
+          "accuracy": 0.946725,
+          "ece": 0.01303
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.92483,
+          "log_loss": 0.146199,
+          "accuracy": 0.943173,
+          "ece": 0.020196
+        },
+        "MLP": {
+          "roc_auc": 0.909457,
+          "log_loss": 0.156247,
+          "accuracy": 0.94633,
+          "ece": 0.012705
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.936681,
+          "log_loss": 0.13544,
+          "accuracy": 0.945146,
+          "ece": 0.011695
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.931655,
+          "log_loss": 0.137864,
+          "accuracy": 0.945541,
+          "ece": 0.007257
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.940783,
+          "log_loss": 0.129918,
+          "accuracy": 0.949487,
+          "ece": 0.006176
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.940728,
+          "log_loss": 0.129954,
+          "accuracy": 0.949487,
+          "ece": 0.005869
+        }
+      }
+    },
+    {
+      "openml_id": 1489,
+      "slug": "phoneme",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 5404,
+      "n_features": 5,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.9975,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0025,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9986,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.978056,
+          "log_loss": 0.172763,
+          "accuracy": 0.927276,
+          "ece": 0.011138
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.926311,
+          "log_loss": 0.317271,
+          "accuracy": 0.86584,
+          "ece": 0.014493
+        },
+        "CatBoost": {
+          "roc_auc": 0.954477,
+          "log_loss": 0.247697,
+          "accuracy": 0.895633,
+          "ece": 0.015883
+        },
+        "LightGBM": {
+          "roc_auc": 0.955419,
+          "log_loss": 0.243886,
+          "accuracy": 0.899149,
+          "ece": 0.008783
+        },
+        "XGBoost": {
+          "roc_auc": 0.942403,
+          "log_loss": 0.277968,
+          "accuracy": 0.882494,
+          "ece": 0.017041
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.961637,
+          "log_loss": 0.252576,
+          "accuracy": 0.907291,
+          "ece": 0.06336
+        },
+        "MLP": {
+          "roc_auc": 0.929026,
+          "log_loss": 0.306188,
+          "accuracy": 0.863434,
+          "ece": 0.010459
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.961105,
+          "log_loss": 0.238638,
+          "accuracy": 0.90433,
+          "ece": 0.037445
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.961843,
+          "log_loss": 0.227335,
+          "accuracy": 0.908586,
+          "ece": 0.012285
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.978019,
+          "log_loss": 0.172348,
+          "accuracy": 0.927276,
+          "ece": 0.010206
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.978019,
+          "log_loss": 0.172348,
+          "accuracy": 0.927276,
+          "ece": 0.010206
+        }
+      }
+    },
+    {
+      "openml_id": 1494,
+      "slug": "qsar-biodeg",
+      "suite_tag": "TabZilla-Hard/CC18",
+      "n_rows": 1055,
+      "n_features": 41,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.7236,
+        "BW_RFF_KRR": 0.0582,
+        "CatBoost": 0.047,
+        "LightGBM": 0.0484,
+        "XGBoost": 0.0085,
+        "ExtraTrees": 0.1003,
+        "MLP": 0.014
+      },
+      "mean_temp": 0.9457,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.947777,
+          "log_loss": 0.272106,
+          "accuracy": 0.896682,
+          "ece": 0.029422
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.928055,
+          "log_loss": 0.316514,
+          "accuracy": 0.864455,
+          "ece": 0.033341
+        },
+        "CatBoost": {
+          "roc_auc": 0.931461,
+          "log_loss": 0.318222,
+          "accuracy": 0.873934,
+          "ece": 0.041126
+        },
+        "LightGBM": {
+          "roc_auc": 0.933993,
+          "log_loss": 0.311452,
+          "accuracy": 0.869194,
+          "ece": 0.037278
+        },
+        "XGBoost": {
+          "roc_auc": 0.925735,
+          "log_loss": 0.318252,
+          "accuracy": 0.864455,
+          "ece": 0.015043
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.938566,
+          "log_loss": 0.301778,
+          "accuracy": 0.879621,
+          "ece": 0.042372
+        },
+        "MLP": {
+          "roc_auc": 0.921216,
+          "log_loss": 0.379493,
+          "accuracy": 0.869194,
+          "ece": 0.052025
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.942755,
+          "log_loss": 0.283438,
+          "accuracy": 0.876777,
+          "ece": 0.025149
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.939046,
+          "log_loss": 0.291933,
+          "accuracy": 0.875829,
+          "ece": 0.014426
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.94634,
+          "log_loss": 0.274218,
+          "accuracy": 0.887204,
+          "ece": 0.016497
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.945958,
+          "log_loss": 0.274556,
+          "accuracy": 0.886256,
+          "ece": 0.024039
+        }
+      }
+    },
+    {
+      "openml_id": 1497,
+      "slug": "wall-robot-navigation",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 5456,
+      "n_features": 24,
+      "n_classes": 4,
+      "mean_weights": {
+        "TabICL_v2": 0.0149,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.2576,
+        "LightGBM": 0.6472,
+        "XGBoost": 0.0802,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9012,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.999882,
+          "log_loss": 0.022084,
+          "accuracy": 0.990836,
+          "ece": 0.00197
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.992803,
+          "log_loss": 0.179908,
+          "accuracy": 0.939333,
+          "ece": 0.015999
+        },
+        "CatBoost": {
+          "roc_auc": 0.99998,
+          "log_loss": 0.015675,
+          "accuracy": 0.995601,
+          "ece": 0.007108
+        },
+        "LightGBM": {
+          "roc_auc": 0.999973,
+          "log_loss": 0.010377,
+          "accuracy": 0.996151,
+          "ece": 0.002632
+        },
+        "XGBoost": {
+          "roc_auc": 0.999979,
+          "log_loss": 0.015516,
+          "accuracy": 0.996701,
+          "ece": 0.008451
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.998515,
+          "log_loss": 0.145678,
+          "accuracy": 0.969758,
+          "ece": 0.079671
+        },
+        "MLP": {
+          "roc_auc": 0.996858,
+          "log_loss": 0.121699,
+          "accuracy": 0.958394,
+          "ece": 0.013886
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.999953,
+          "log_loss": 0.051824,
+          "accuracy": 0.995601,
+          "ece": 0.040164
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.999989,
+          "log_loss": 0.007706,
+          "accuracy": 0.997067,
+          "ece": 0.00137
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.999989,
+          "log_loss": 0.007637,
+          "accuracy": 0.997067,
+          "ece": 0.001463
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.999989,
+          "log_loss": 0.007637,
+          "accuracy": 0.997067,
+          "ece": 0.001463
+        }
+      }
+    },
+    {
+      "openml_id": 40701,
+      "slug": "churn",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 5000,
+      "n_features": 20,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.9372,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0628,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9949,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.933663,
+          "log_loss": 0.1183,
+          "accuracy": 0.9696,
+          "ece": 0.006172
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.896642,
+          "log_loss": 0.228788,
+          "accuracy": 0.9146,
+          "ece": 0.011715
+        },
+        "CatBoost": {
+          "roc_auc": 0.920209,
+          "log_loss": 0.145575,
+          "accuracy": 0.9602,
+          "ece": 0.00981
+        },
+        "LightGBM": {
+          "roc_auc": 0.920178,
+          "log_loss": 0.156296,
+          "accuracy": 0.9568,
+          "ece": 0.014663
+        },
+        "XGBoost": {
+          "roc_auc": 0.921339,
+          "log_loss": 0.163379,
+          "accuracy": 0.9562,
+          "ece": 0.021553
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.917741,
+          "log_loss": 0.210771,
+          "accuracy": 0.9364,
+          "ece": 0.049515
+        },
+        "MLP": {
+          "roc_auc": 0.9066,
+          "log_loss": 0.214526,
+          "accuracy": 0.9454,
+          "ece": 0.020183
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.922732,
+          "log_loss": 0.155435,
+          "accuracy": 0.9636,
+          "ece": 0.03299
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.920123,
+          "log_loss": 0.145869,
+          "accuracy": 0.9602,
+          "ece": 0.012665
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.931753,
+          "log_loss": 0.118101,
+          "accuracy": 0.9698,
+          "ece": 0.002602
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.931753,
+          "log_loss": 0.118101,
+          "accuracy": 0.9698,
+          "ece": 0.002602
+        }
+      }
+    },
+    {
+      "openml_id": 40975,
+      "slug": "car",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 1728,
+      "n_features": 6,
+      "n_classes": 4,
+      "mean_weights": {
+        "TabICL_v2": 0.8373,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.1432,
+        "LightGBM": 0.0,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0195
+      },
+      "mean_temp": 0.9416,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.999872,
+          "log_loss": 0.020215,
+          "accuracy": 0.991898,
+          "ece": 0.004081
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.989877,
+          "log_loss": 0.161005,
+          "accuracy": 0.940394,
+          "ece": 0.024066
+        },
+        "CatBoost": {
+          "roc_auc": 0.999881,
+          "log_loss": 0.06477,
+          "accuracy": 0.994213,
+          "ece": 0.049475
+        },
+        "LightGBM": {
+          "roc_auc": 0.999576,
+          "log_loss": 0.068642,
+          "accuracy": 0.98669,
+          "ece": 0.042371
+        },
+        "XGBoost": {
+          "roc_auc": 0.998613,
+          "log_loss": 0.132138,
+          "accuracy": 0.975116,
+          "ece": 0.078447
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.997912,
+          "log_loss": 0.174727,
+          "accuracy": 0.96875,
+          "ece": 0.103707
+        },
+        "MLP": {
+          "roc_auc": 0.999393,
+          "log_loss": 0.051485,
+          "accuracy": 0.984375,
+          "ece": 0.019678
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.999845,
+          "log_loss": 0.0853,
+          "accuracy": 0.991898,
+          "ece": 0.064236
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.999921,
+          "log_loss": 0.016625,
+          "accuracy": 0.993056,
+          "ece": 0.003923
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.999908,
+          "log_loss": 0.017365,
+          "accuracy": 0.993634,
+          "ece": 0.006439
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.999908,
+          "log_loss": 0.017365,
+          "accuracy": 0.993634,
+          "ece": 0.006439
+        }
+      }
+    },
+    {
+      "openml_id": 40982,
+      "slug": "steel-plates-fault",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 1941,
+      "n_features": 27,
+      "n_classes": 7,
+      "mean_weights": {
+        "TabICL_v2": 0.9011,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0,
+        "LightGBM": 0.0989,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9641,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.975937,
+          "log_loss": 0.416298,
+          "accuracy": 0.834621,
+          "ece": 0.025251
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.938243,
+          "log_loss": 0.726555,
+          "accuracy": 0.741886,
+          "ece": 0.032379
+        },
+        "CatBoost": {
+          "roc_auc": 0.966604,
+          "log_loss": 0.521659,
+          "accuracy": 0.79289,
+          "ece": 0.029907
+        },
+        "LightGBM": {
+          "roc_auc": 0.967616,
+          "log_loss": 0.503035,
+          "accuracy": 0.801649,
+          "ece": 0.048098
+        },
+        "XGBoost": {
+          "roc_auc": 0.96353,
+          "log_loss": 0.528253,
+          "accuracy": 0.788769,
+          "ece": 0.032106
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.962641,
+          "log_loss": 0.581932,
+          "accuracy": 0.773828,
+          "ece": 0.07542
+        },
+        "MLP": {
+          "roc_auc": 0.947047,
+          "log_loss": 0.645761,
+          "accuracy": 0.756311,
+          "ece": 0.030104
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.968302,
+          "log_loss": 0.502122,
+          "accuracy": 0.802679,
+          "ece": 0.047217
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.968469,
+          "log_loss": 0.485659,
+          "accuracy": 0.804225,
+          "ece": 0.026789
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.97575,
+          "log_loss": 0.41331,
+          "accuracy": 0.834106,
+          "ece": 0.024027
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.97575,
+          "log_loss": 0.41331,
+          "accuracy": 0.834106,
+          "ece": 0.024027
+        }
+      }
+    },
+    {
+      "openml_id": 40983,
+      "slug": "wilt",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 4839,
+      "n_features": 5,
+      "n_classes": 2,
+      "mean_weights": {
+        "TabICL_v2": 0.9216,
+        "BW_RFF_KRR": 0.0147,
+        "CatBoost": 0.0288,
+        "LightGBM": 0.0045,
+        "XGBoost": 0.0063,
+        "ExtraTrees": 0.0,
+        "MLP": 0.0242
+      },
+      "mean_temp": 0.9681,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.995805,
+          "log_loss": 0.029446,
+          "accuracy": 0.988427,
+          "ece": 0.002621
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.990751,
+          "log_loss": 0.046934,
+          "accuracy": 0.984708,
+          "ece": 0.0086
+        },
+        "CatBoost": {
+          "roc_auc": 0.991702,
+          "log_loss": 0.040413,
+          "accuracy": 0.986774,
+          "ece": 0.003525
+        },
+        "LightGBM": {
+          "roc_auc": 0.991579,
+          "log_loss": 0.041251,
+          "accuracy": 0.984914,
+          "ece": 0.004083
+        },
+        "XGBoost": {
+          "roc_auc": 0.991482,
+          "log_loss": 0.048231,
+          "accuracy": 0.983261,
+          "ece": 0.006122
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.993227,
+          "log_loss": 0.060242,
+          "accuracy": 0.979955,
+          "ece": 0.018431
+        },
+        "MLP": {
+          "roc_auc": 0.992645,
+          "log_loss": 0.036489,
+          "accuracy": 0.988427,
+          "ece": 0.001954
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.995119,
+          "log_loss": 0.038228,
+          "accuracy": 0.986567,
+          "ece": 0.007453
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.993408,
+          "log_loss": 0.036173,
+          "accuracy": 0.988014,
+          "ece": 0.004281
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.995164,
+          "log_loss": 0.029603,
+          "accuracy": 0.988427,
+          "ece": 0.002361
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.994964,
+          "log_loss": 0.029636,
+          "accuracy": 0.988841,
+          "ece": 0.002633
+        }
+      }
+    },
+    {
+      "openml_id": 40984,
+      "slug": "segment",
+      "suite_tag": "OpenML-CC18",
+      "n_rows": 2310,
+      "n_features": 18,
+      "n_classes": 7,
+      "mean_weights": {
+        "TabICL_v2": 0.9616,
+        "BW_RFF_KRR": 0.0,
+        "CatBoost": 0.0,
+        "LightGBM": 0.0234,
+        "XGBoost": 0.0,
+        "ExtraTrees": 0.015,
+        "MLP": 0.0
+      },
+      "mean_temp": 0.9855,
+      "metrics": {
+        "TabICL_v2": {
+          "roc_auc": 0.999416,
+          "log_loss": 0.049281,
+          "accuracy": 0.983117,
+          "ece": 0.007248
+        },
+        "BW_RFF_KRR": {
+          "roc_auc": 0.994818,
+          "log_loss": 0.165994,
+          "accuracy": 0.954978,
+          "ece": 0.014038
+        },
+        "CatBoost": {
+          "roc_auc": 0.99884,
+          "log_loss": 0.086995,
+          "accuracy": 0.974459,
+          "ece": 0.021245
+        },
+        "LightGBM": {
+          "roc_auc": 0.999139,
+          "log_loss": 0.066272,
+          "accuracy": 0.977922,
+          "ece": 0.00903
+        },
+        "XGBoost": {
+          "roc_auc": 0.998779,
+          "log_loss": 0.096657,
+          "accuracy": 0.971861,
+          "ece": 0.02294
+        },
+        "ExtraTrees": {
+          "roc_auc": 0.998571,
+          "log_loss": 0.124988,
+          "accuracy": 0.965801,
+          "ece": 0.05215
+        },
+        "MLP": {
+          "roc_auc": 0.997262,
+          "log_loss": 0.117151,
+          "accuracy": 0.960606,
+          "ece": 0.007948
+        },
+        "Abl_EqualBlend": {
+          "roc_auc": 0.999122,
+          "log_loss": 0.082663,
+          "accuracy": 0.97619,
+          "ece": 0.028811
+        },
+        "Abl_NoTabICL": {
+          "roc_auc": 0.999158,
+          "log_loss": 0.064728,
+          "accuracy": 0.976623,
+          "ece": 0.007088
+        },
+        "Abl_NoSpectral": {
+          "roc_auc": 0.999401,
+          "log_loss": 0.049074,
+          "accuracy": 0.984416,
+          "ece": 0.006293
+        },
+        "BW_TABZILLA_PRISM": {
+          "roc_auc": 0.999401,
+          "log_loss": 0.049074,
+          "accuracy": 0.984416,
+          "ece": 0.006293
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 1548.02
+}
